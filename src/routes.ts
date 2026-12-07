@@ -1,0 +1,30 @@
+export const ROUTES = {
+  HOME: '/',
+  BROWSE: '/browse',
+  DASHBOARD: '/dashboard',
+  NOTIFICATIONS: '/notifications',
+  DASHBOARD_NEW_REQUESTS: '/dashboard/new-requests',
+  DASHBOARD_BOOKINGS: '/dashboard/bookings',
+  DASHBOARD_CALENDAR: '/dashboard/calendar',
+  DASHBOARD_LISTINGS: '/dashboard/listings',
+  DASHBOARD_ANALYTICS: '/dashboard/analytics',
+  DASHBOARD_MY_EVENTS: '/dashboard/my-events',
+  DASHBOARD_FAVORITES: '/dashboard/favorites',
+  DASHBOARD_INSIGHTS: '/dashboard/insights',
+  // Admin routes
+  DASHBOARD_USERS: '/dashboard/users',
+  DASHBOARD_LISTING_MANAGEMENT: '/dashboard/listing-management',
+  DASHBOARD_DISPUTES: '/dashboard/disputes',
+  DASHBOARD_ADMIN_ANALYTICS: '/dashboard/admin-analytics',
+  DASHBOARD_ADMIN_NOTIFICATIONS: '/dashboard/admin-notifications',
+
+  HOW_IT_WORKS: '/how-it-works',
+  BECOME_VENDOR: '/become-vendor',
+  SAFETY: '/safety',
+  TERMS: '/terms',
+  PRIVACY: '/privacy',
+  MESSAGES: '/messages',
+  SETTINGS: '/settings',
+  CONTACT: '/contact',
+  SIGN_IN: '/signin'
+}

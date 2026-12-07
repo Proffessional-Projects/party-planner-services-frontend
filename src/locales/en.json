@@ -1,0 +1,1291 @@
+{
+  "common": {
+    "select": "Select",
+    "noOptionsAvailable": "No options available",
+    "logoAlt": "PartyGo Logo",
+    "logo": "PartyGo",
+    "beta": "Beta",
+    "actions": "Actions",
+    "browse": "Browse",
+    "dashboard": "Dashboard",
+    "howItWorks": "How It Works",
+    "becomeVendor": "Become a Vendor",
+    "browseVendors": "Browse Vendors",
+    "safetyGuidelines": "Safety Guidelines",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "helpCenter": "Help Center",
+    "supportEmail": "support@partygo.app",
+    "getInTouch": "Get In Touch",
+    "allRightsReserved": "PartyGo. All rights reserved.",
+    "madeWith": "Made with",
+    "forPartyPlannersEverywhere": "for party planners everywhere",
+    "howItWorksDescription": "A simple, guided journey for customers and vendors.",
+    "findListings": "Find Listings",
+    "messages": "Messages",
+    "settings": "Settings",
+    "signOut": "Sign Out",
+    "signIn": "Sign In",
+    "favorites": "Favorites",
+    "viewCart": "View Cart",
+    "cancel": "Cancel",
+    "user": "User",
+    "delete": "Delete",
+    "remove": "Remove",
+    "noInternetConnection": "No internet Found. Try Again after checking your internet connection.",
+    "noResultsFound": "No results found",
+    "uploadImagesLabel": "Upload images",
+    "uploadImagesFormats": "JPEG, PNG, WebP up to 5MB each",
+    "uploadChooseFiles": "Choose files",
+    "uploadLimitReached": "Limit reached",
+    "uploadPanelHint": "Use clear, well-lit images. JPEG, PNG, WebP up to 5MB each.",
+    "uploadPanelTitle": "Drag and drop images here, or click to browse",
+    "uploadPanelSubtitle": "Supports JPEG, PNG, WebP up to 5MB each",
+    "uploadPanelSelectImages": "Select Images",
+    "accessRestrictedTitle": "Access restricted",
+    "accessRestrictedDescription": "You don't have permission to view this section of the dashboard. Please check your account role or navigate to an available tab.",
+    "goToHome": "Go to Home",
+    "loading": "Loading...",
+    "searchPlaceholder": "Search listings",
+    "all": "All",
+    "fields": {
+      "address": "Address",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "fullName": "Full Name",
+      "phone": "Phone Number",
+      "businessName": "Business Name",
+      "pinLocation": "Pin Location",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "addressPlaceholder": "Enter Address"
+    },
+    "card": {
+      "addPhotos": "Add photos",
+      "outOfStock": "Out of stock",
+      "lowStock": "Low stock",
+      "lowStockSuffix": "left",
+      "inStockPrefix": "In stock",
+      "inStockSuffix": "available",
+      "bookNow": "Book now",
+      "addToCart": "Add to cart",
+      "askQuestion": "Ask question",
+      "editListing": "Edit listing",
+      "deactivateListing": "Deactivate listing",
+      "activateListing": "Activate listing",
+      "listingActionsLabel": "Listing actions",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "signupToChat": "Sign up as customer to converse with vendor"
+    },
+    "cart": {
+      "title": "Your cart",
+      "emptyHeading": "Your cart is empty",
+      "item": "item",
+      "items": "items",
+      "vendor": "vendor",
+      "vendors": "vendors",
+      "multiVendorBooking": "Multi-vendor booking",
+      "coordinatingItems": "Coordinating {{totalItems}} {{itemText}} from {{totalVendors}} {{vendorText}}",
+      "subtotal": "Subtotal",
+      "orderSummary": "Order Summary",
+      "subtotalWithItems": "Subtotal ({{totalItems}} {{itemText}})",
+      "platformFee": "Platform fee 5%",
+      "estimatedTax": "Estimated tax",
+      "total": "Total",
+      "proceedToBook": "Proceed to Book",
+      "date": "Date",
+      "removeItem": "Remove item",
+      "removeItemDescription": "Are you sure you want to remove this item from your cart?",
+      "editCartItem": "Edit cart item",
+      "reviews": "4.8 (24 reviews)"
+    },
+    "weekdays": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    }
+  },
+  "dashboard": {
+    "overview": "Overview",
+    "newRequests": "New requests",
+    "bookings": "Bookings",
+    "calendar": "Calendar",
+    "listings": "Listings",
+    "analytics": "Analytics",
+    "myEvents": "My Events",
+    "insights": "Insights",
+    "disputeManagement": "Dispute Management",
+    "listingManagement": {
+      "title": "Listing Management",
+      "subtitle": "Review and manage all vendor listings on the platform",
+      "searchPlaceholder": "Search by title, description or email...",
+      "anyRating": "Any rating",
+      "columns": {
+        "status": "Status",
+        "rate": "Rate",
+        "images": "Images",
+        "category": "Category",
+        "listingType": "Listing Type",
+        "vendor": "Vendor",
+        "description": "Description",
+        "listing": "Listing",
+        "rateType": "Rate Type",
+        "totalBookings": "Total Bookings"
+      },
+      "actions": {
+        "approve": "Approve",
+        "suspend": "Suspend",
+        "unsuspend": "Un-Suspend",
+        "reject": "Reject",
+        "viewDetails": "View Details"
+      },
+      "modals": {
+        "approve": {
+          "title": "Approve Listing",
+          "titleSuspend": "Un-Suspend Listing",
+          "description": "Are you sure you want to approve this listing? It will become active and visible to customers.",
+          "descriptionSuspend": "Are you sure you want to un-suspend this listing? It will become active and visible to customers."
+        },
+        "suspend": {
+          "title": "Suspend Listing",
+          "description": "Are you sure you want to suspend this listing? It will become inactive and hidden from customers."
+        },
+        "reject": {
+          "title": "Reject Listing",
+          "description": "Are you sure you want to reject this listing? It will become inactive and hidden from customers."
+        },
+        "confirm": "Confirm",
+        "cancel": "Cancel"
+      },
+      "status": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "suspended": "Suspended",
+        "rejected": "Rejected"
+      }
+    },
+    "userManagement": {
+      "title": "User Management",
+      "subtitle": "Manage users, approve vendors, and oversee platform accounts",
+      "searchPlaceholder": "Search by name or email...",
+      "filters": {
+        "allStatus": "All Status",
+        "allAvailability": "All Availability",
+        "available": "Available",
+        "unavailable": "Unavailable",
+        "allUsers": "All Users",
+        "active": "Active",
+        "inactive": "Inactive",
+        "pending": "Pending",
+        "unapproved": "Unapproved",
+        "verified": "Verified",
+        "rejected": "Rejected",
+        "suspended": "Suspended",
+        "pendingApproval": "Pending Approval",
+        "customers": "Customers",
+        "vendors": "Vendors"
+      },
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "avatar": "Avatar",
+        "location": "Location",
+        "favoritesCount": "Favorites",
+        "joined": "Joined",
+        "isAvailable": "Available",
+        "verificationIds": "Verification IDs",
+        "businessName": "Business Name",
+        "role": "Role",
+        "status": "Status",
+        "lastLogin": "Last Login",
+        "actions": "Actions",
+        "never": "Never"
+      },
+      "actions": {
+        "viewDetails": "View Details",
+        "suspendAccount": "Suspend Account",
+        "activateAccount": "Activate Account",
+        "approveVendor": "Approve Vendor",
+        "unSuspendAccount": "Un-Suspend Account",
+        "rejectVendor": "Reject Vendor"
+      },
+      "modals": {
+        "suspendVendor": {
+          "title": "Suspend Vendor",
+          "description": "Are you sure you want to suspend this vendor? They will no longer be able to use the platform."
+        },
+        "approveVendor": {
+          "title": "Approve Vendor",
+          "titleUnSuspend": "Un-Suspend Vendor",
+          "description": "Are you sure you want to approve this vendor? They will be verified and can start using the platform.",
+          "descriptionUnSuspend": "Are you sure you want to un-suspend this vendor? They will be able to use the platform again."
+        },
+        "rejectVendor": {
+          "title": "Reject Vendor",
+          "description": "Are you sure you want to reject this vendor application? This action cannot be undone."
+        },
+        "reasonLabel": "Reason",
+        "reasonPlaceholder": "Enter reason",
+        "confirm": "Confirm",
+        "cancel": "Cancel"
+      }
+    },
+    "availabilityWarning": {
+      "title": "Availability Disabled",
+      "description": "Your listings are not visible on the browse page. Please enable availability in",
+      "linkText": "Calendar Availability Settings",
+      "continuation": "to make your listings visible to customers."
+    },
+    "adminDashboard": {
+      "stats": {
+        "totalUsers": {
+          "label": "Total Users",
+          "helperText": "All registered users"
+        },
+        "activeListings": {
+          "label": "Active Listings",
+          "helperText": "Currently live on platform"
+        },
+        "pendingApprovals": {
+          "label": "Pending Approvals",
+          "helperText": "Require admin attention"
+        },
+        "openDisputes": {
+          "label": "Open Disputes",
+          "helperText": "Require admin attention"
+        },
+        "totalVendors": {
+          "label": "Total Vendors",
+          "helperText": "All vendor accounts"
+        },
+        "totalCustomers": {
+          "label": "Total Customers",
+          "helperText": "All customer accounts"
+        },
+        "activeBookings": {
+          "label": "Active Bookings",
+          "helperText": "Currently active"
+        },
+        "totalRevenue": {
+          "label": "Total Revenue",
+          "helperText": "Platform revenue"
+        },
+        "pendingVendors": {
+          "label": "Pending Vendors",
+          "helperText": "Awaiting approval"
+        },
+        "pendingListings": {
+          "label": "Pending Listings",
+          "helperText": "Awaiting approval"
+        }
+      }
+    }
+  },
+  "favorites": {
+    "subtitle": "Saved listings you’ve favorited."
+  },
+  "overviewSection": {
+    "heroTitle": "New to PartyGo? Create your first listing and start receiving requests.",
+    "heroDescription": "You can also review how messaging and bookings work.",
+    "createListing": "Create listing",
+    "howItWorks": "How it works",
+    "stats": {
+      "totalRevenue": {
+        "label": "Total Revenue",
+        "helperText": "All time earnings",
+        "customerLabel": "Total Spent",
+        "customerHelperText": "All time"
+      },
+      "thisMonth": {
+        "label": "This Month",
+        "helperText": "New bookings",
+        "customerLabel": "Total Events",
+        "customerHelperText": "All time"
+      },
+      "averageRating": {
+        "label": "Average Rating",
+        "helperText": "Customer satisfaction",
+        "customerLabel": "Average Booking",
+        "customerHelperText": "Per event"
+      },
+      "repeatRate": {
+        "label": "Repeat Rate",
+        "helperText": "Customer retention",
+        "customerLabel": "Completed Events",
+        "customerHelperText": "Past celebrations"
+      }
+    },
+    "pendingRequests": {
+      "title": "Pending Requests",
+      "emptyHeading": "No pending requests",
+      "emptyDescription": "You’re all caught up.",
+      "actionLabel": "Review"
+    },
+    "upcomingEvents": {
+      "title": "Upcoming Events",
+      "emptyHeading": "No upcoming events",
+      "emptyDescription": "Nothing scheduled yet."
+    }
+  },
+  "analyticsSection": {
+    "stats": {
+      "totalCustomers": {
+        "label": "Total Customers",
+        "helperText": "All time"
+      },
+      "repeatCustomers": {
+        "label": "Repeat Customers",
+        "helperText": "Loyal clients"
+      },
+      "averageClv": {
+        "label": "Average CLV",
+        "helperText": "Customer lifetime value"
+      },
+      "completedEvents": {
+        "label": "Monthly Bookings",
+        "helperText": "Bookings this month"
+      }
+    },
+    "customerInsights": {
+      "averageBooking": {
+        "label": "Average Booking",
+        "helperText": "Per event"
+      },
+      "totalEvents": {
+        "label": "Total Events",
+        "helperText": "All time"
+      },
+      "preferredCategories": {
+        "label": "Preferred Categories",
+        "helperText": "Top categories"
+      },
+      "favouriteServices": {
+        "label": "Favourite Services",
+        "helperText": "Your favourite services"
+      },
+      "partyPreferences": {
+        "title": "Your Party Preferences",
+        "emptyMessage": "Your preferred categories will appear here once you make bookings."
+      }
+    },
+    "monthlyPerformance": {
+      "title": "Monthly Performance",
+      "rightLabel": "Revenue",
+      "emptyHeading": "No monthly performance data",
+      "emptyDescription": "Monthly performance data will appear here once you have bookings."
+    }
+  },
+  "settings": {
+    "profile": {
+      "title": "Profile Information",
+      "subtitle": "Complete your profile to help customers find and trust your services.",
+      "changeAvatar": "Change Avatar",
+      "businessNameLabel": "Business Name",
+      "businessNamePlaceholder": "Your business or company name",
+      "locationLabel": "Location",
+      "locationPlaceholder": "City, State or Area you serve",
+      "bioLabel": "Bio (Optional)",
+      "bioPlaceholder": "Tell us about yourself and your services",
+      "vendorTypeLabel": "Vendor Type (Optional)",
+      "vendorTypePlaceholder": "Select your vendor type",
+      "removeAvatar": "Remove",
+      "saveChanges": "Save Changes"
+    },
+    "changePassword": {
+      "title": "Change Password",
+      "subtitle": "Update your password to keep your account secure.",
+      "currentPasswordLabel": "Current Password",
+      "currentPasswordPlaceholder": "Enter your current password",
+      "newPasswordLabel": "New Password",
+      "newPasswordPlaceholder": "Enter your new password",
+      "confirmNewPasswordLabel": "Confirm New Password",
+      "confirmNewPasswordPlaceholder": "Confirm your new password",
+      "changePasswordButton": "Change Password"
+    },
+    "stripe": {
+      "title": "Payouts via Stripe",
+      "subtitle": "Connect your account to receive payouts securely.",
+      "status": {
+        "default": "Finish onboarding to start receiving payouts.",
+        "error": "Unable to fetch status. Please try again.",
+        "loading": "Checking onboarding status...",
+        "connected": "Your account is connected to Stripe."
+      },
+      "balanceTitle": "Current balance",
+      "balanceLoading": "Fetching current balance...",
+      "balanceError": "Unable to fetch balance. Please try again.",
+      "availableLabel": "Available",
+      "pendingLabel": "Pending",
+      "cta": {
+        "connected": "Open Stripe connected account",
+        "onboarding": "Complete Stripe onboarding"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "forgotPassword": "Forgot Password?",
+    "createAccount": "Create Account",
+    "accountType": "Account Type",
+    "chooseRole": "Choose your role",
+    "resetPasswordDescription": "Enter your email address and we'll send you a link to reset your password.",
+    "sendResetLink": "Send Reset OTP",
+    "backToSignIn": "Back to Sign In",
+    "termsAgreement": "By continuing, you agree to our",
+    "termsOfService": "Terms of Service",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy",
+    "error": "Error",
+    "modalTitles": {
+      "signIn": "Welcome Back!",
+      "signUp": "Join PartyGo!",
+      "otpVerification": "Verify Your Email",
+      "resetPassword": "Reset Password"
+    },
+    "accountTypes": {
+      "customer": "Party Host (Customer)",
+      "vendor": "Party Vendor (Business)"
+    },
+    "placeholders": {
+      "email": "your@email.com",
+      "password": "••••••••",
+      "fullName": "Your full name",
+      "phone": "(555) 123-4567",
+      "address": "Enter Address",
+      "businessName": "Your business name",
+      "latitude": "Latitude",
+      "longitude": "Longitude"
+    },
+    "otpDescription": "Enter the 6-digit code sent to your email address.",
+    "haveNotReceivedOtp": "Haven't received a verification code in your email?",
+    "resendOtp": "Resend OTP",
+    "verifyOtp": "Verify Code",
+    "businessDocumentsOptional": "Verification ID",
+    "otpWillExpireIn": "OTP will expire in",
+    "otpExpiredMessage": "OTP has expired. Please request a new code.",
+    "resetPassword": "Reset Password",
+    "vendorOnboardingTitle": "Complete Vendor Profile",
+    "vendorOnboardingDescription": "Tell us more about your business to complete your vendor profile.",
+    "vendorOnboardingSubmit": "Complete Onboarding",
+    "unapprovedUser": {
+      "title": "Account Pending Approval",
+      "message": "Your account is currently pending admin approval. You will be able to access the application once an administrator has reviewed and approved your account. We'll notify you once your account has been approved.",
+      "signOut": "Sign Out",
+      "goToBrowse": "Go to Browse Page"
+    },
+    "rejectedUser": {
+      "title": "Application Rejected",
+      "message": "We regret to inform you that your vendor application has been rejected. If you have any questions or would like to appeal this decision, please contact our support team. You can continue browsing our platform as a customer.",
+      "signOut": "Sign Out",
+      "goToBrowse": "Go to Browse Page"
+    }
+  },
+  "listing": {
+    "creation": {
+      "modalTitle": "Create New Listing",
+      "modalQuestion": "What would you like to list?",
+      "modalSubtext": "Choose the type of listing you want to create",
+      "cards": {
+        "serviceTitle": "Offer a Service",
+        "serviceDescription": "DJ services, catering, photography, and other professional services",
+        "equipmentTitle": "Rent Equipment",
+        "equipmentDescription": "Party supplies, sound equipment, lighting, tables, and rental items",
+        "packageTitle": "Create Packages",
+        "packageDescription": "Bundle multiple items together for convenient booking and pricing"
+      }
+    },
+    "listingsSection": {
+      "title": "Your Listings",
+      "subtitle": "Manage your services, equipment, and packages.",
+      "createButton": "Create New Listing",
+      "stripeTooltip": "Please connect your Stripe account in Settings before creating listings.",
+      "emptyHeading": "You have no listings yet.",
+      "emptyHeadingSearch": "No Listings Found for {{searchQuery}}",
+      "emptyDescription": "Create your first listing to get started.",
+      "emptyDescriptionSearch": "Create a listing to get started. Or you can browse using other keywords or filters.",
+      "deleteModal": {
+        "label": "Delete listing",
+        "description": "Are you sure you want to delete this listing? This action cannot be undone.",
+        "primaryLabel": "Delete"
+      },
+      "statusModal": {
+        "deactivateLabel": "Deactivate listing",
+        "activateLabel": "Activate listing",
+        "deactivateDescription": "Are you sure you want to deactivate this listing? It will no longer appear to customers.",
+        "activateDescription": "Are you sure you want to activate this listing? It will become visible to customers.",
+        "deactivatePrimaryLabel": "Deactivate",
+        "activatePrimaryLabel": "Activate"
+      },
+      "statusMessages": {
+        "rejected": "This listing has been rejected by admin.",
+        "suspended": "This listing has been suspended by admin.",
+        "pending": "This listing is pending admin approval."
+      }
+    },
+    "filters": {
+      "typeService": "Services",
+      "typeEquipment": "Equipment",
+      "typePackage": "Packages",
+      "sortNewest": "Newest",
+      "sortPriceLowToHigh": "Price: Low to High",
+      "sortPriceHighToLow": "Price: High to Low",
+      "sortTopRated": "Top Rated",
+      "sortMostBooked": "Most Booked",
+      "radius": {
+        "select": "Select radius",
+        "5": "5 miles",
+        "10": "10 miles",
+        "25": "25 miles",
+        "50": "50 miles",
+        "100": "100 miles"
+      },
+      "rating": {
+        "select": "Select rating",
+        "4": "4+ stars",
+        "4.5": "4.5+ stars",
+        "5": "5 stars"
+      },
+      "delivery": {
+        "select": "Select delivery",
+        "pickup": "Pickup",
+        "delivery": "Delivery",
+        "both": "Both"
+      }
+    },
+    "form": {
+      "createServiceTitle": "Create service listing",
+      "createEquipmentTitle": "Create equipment listing",
+      "createPackageTitle": "Create package listing",
+      "createGenericTitle": "Create listing",
+      "updateGenericTitle": "Update listing",
+      "fields": {
+        "titleService": "Service Title",
+        "titleEquipment": "Equipment Name",
+        "titlePackage": "Package Name",
+        "category": "Category",
+        "description": "Description",
+        "serviceArea": "Service Area",
+        "location": "Location",
+        "minHoursService": "Minimum Hours",
+        "maxHoursService": "Maximum Hours",
+        "minHoursEquipment": "Minimum Rental (Hours)",
+        "maxHoursEquipment": "Maximum Rental (Hours)",
+        "minHoursPackage": "Minimum Duration (Hours)",
+        "maxHoursPackage": "Maximum Duration (Hours)",
+        "serviceLocation": "Service Location",
+        "deliveryOptions": "Delivery Options",
+        "packageDelivery": "Package Delivery",
+        "hourlyRate": "Hourly Rate ($)",
+        "dailyRate": "Daily Rate ($)",
+        "initialQuantity": "Initial Quantity",
+        "packagePrice": "Package Price ($)"
+      },
+      "placeholders": {
+        "serviceTitle": "DJ Services for Weddings",
+        "equipmentTitle": "Professional Sound System",
+        "packageTitle": "Complete Wedding DJ Package",
+        "serviceDescription": "Describe your service...",
+        "equipmentDescription": "Describe your equipment...",
+        "packageDescription": "List everything included in this package...",
+        "location": "San Francisco Bay Area",
+        "minHours": "1",
+        "maxHours": "8",
+        "hourlyRate": "100",
+        "dailyRate": "200",
+        "initialQuantity": "1",
+        "packagePrice": "1500"
+      },
+      "deliveryOptions": {
+        "pickupOnly": "Pickup Only",
+        "deliveryOnly": "Delivery Only",
+        "pickupAndDelivery": "Pickup and Delivery Options",
+        "atVendorLocation": "At Vendor Location",
+        "atCustomerLocation": "At Customer Location"
+      },
+      "images": {
+        "label": "Images"
+      },
+      "rateType": {
+        "label": "Rate Type",
+        "options": {
+          "hourlyRate": "Hourly Rate",
+          "perHeadRate": "Per Head Rate",
+          "fixedRate": "Fixed Rate"
+        }
+      },
+      "equipmentPricing": {
+        "labels": {
+          "pricePerTable": "Price Per Table",
+          "pricePerSeating": "Price Per Seating",
+          "pricePerTableLinens": "Price Per Table",
+          "pricePerPersonLinens": "Price Per Linens",
+          "pricePerTent": "Price Per Tent",
+          "pricePerCanopy": "Price Per Canopy",
+          "pricePerSpeaker": "Price Per Speaker",
+          "pricePerMicrophone": "Price Per Microphone",
+          "pricePerStage": "Price Per Stage",
+          "pricePerFlooring": "Price Per Flooring"
+        },
+        "placeholders": {
+          "pricePerTable": "Enter price per table",
+          "pricePerSeating": "Enter price per seating",
+          "pricePerTableLinens": "Enter price per table",
+          "pricePerPersonLinens": "Enter price per linens",
+          "pricePerTent": "Enter price per tent",
+          "pricePerCanopy": "Enter price per canopy",
+          "pricePerSpeaker": "Enter price per speaker",
+          "pricePerMicrophone": "Enter price per microphone",
+          "pricePerStage": "Enter price per stage",
+          "pricePerFlooring": "Enter price per flooring"
+        }
+      }
+    }
+  },
+  "bookings": {
+    "calendar": {
+      "title": "Schedule Overview",
+      "availability": "Availability",
+      "noSessions": "No sessions scheduled for this day.",
+      "durationLabel": "Duration",
+      "specialRequestsLabel": "Special requests",
+      "sessionList": {
+        "customerLabel": "Customer",
+        "emailLabel": "Email",
+        "phoneLabel": "Phone"
+      }
+    },
+    "status": {
+      "new_requests": "New Requests",
+      "payment_pending": "Payment Pending",
+      "confirmed": "Confirmed",
+      "in_progress": "In Progress",
+      "ready_for_pickup": "Ready for Pickup",
+      "out_for_delivery": "Out for Delivery",
+      "delivered": "Completed",
+      "in_dispute": "In Dispute",
+      "dispute_resolved": "Resolved",
+      "refunded": "Refunded",
+      "in_use": "In Use",
+      "awaiting_return": "Awaiting Return",
+      "returned": "Returned",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "actions": {
+      "confirm": "Accept booking",
+      "markReadyForPickup": "Mark as Ready for Pickup",
+      "markOutForDelivery": "Mark as Out for Delivery",
+      "startJob": "Start Job",
+      "markPickedUp": "Mark as Picked Up",
+      "markDelivered": "Mark as Delivered/Completed",
+      "markInUse": "Mark In Use",
+      "markAwaitingReturn": "Mark as Awaiting Return",
+      "markReturned": "Mark as Returned",
+      "markCompleted": "Mark as Completed",
+      "completeJob": "Complete Job"
+    },
+    "sortOptions": {
+      "mostUrgent": "Most urgent",
+      "newest": "Newest",
+      "oldest": "Oldest",
+      "highestPrice": "Highest price",
+      "lowestPrice": "Lowest price",
+      "statusPriority": "Status priority"
+    },
+    "modals": {
+      "acceptLabel": "Confirm Booking",
+      "acceptDescription": "Are you sure you want to accept this booking? This will update the booking status.",
+      "declineLabel": "Cancel Booking",
+      "declineDescription": "Are you sure you want to cancel this booking? This action cannot be undone.",
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "cancelBooking": "Cancel Booking",
+      "cancelDescription": "Are you sure you want to cancel this booking? This action cannot be undone.",
+      "back": "Back",
+      "bookModal": {
+        "title": "Book {{title}}",
+        "selectDate": "Select Date",
+        "startTime": "Start Time",
+        "endTime": "End Time",
+        "duration": "Duration",
+        "durationPlaceholder": "Select duration",
+        "selectTime": "Select time",
+        "specialRequests": "Special Requests",
+        "specialRequestsPlaceholder": "Add any special requests or notes...",
+        "bookingSummary": "Booking Summary",
+        "pricePerHour": "Price per hour",
+        "fixedPrice": "Fixed Price",
+        "pricePerHead": "Price Per Head",
+        "durationLabel": "Duration",
+        "totalPrice": "Total Price",
+        "paymentInstruction": "After booking, you'll receive payment instructions with reference:",
+        "bookNow": "Book Now",
+        "cancel": "Cancel"
+      }
+    },
+    "newRequestsSection": {
+      "description2": "You can view and manage all the new requests in this section.",
+      "description": "{{activeBookings}} of {{totalBookings}} active bookings • {{urgentBookings}} urgent",
+      "emptyHeading": "You currently have no new requests.",
+      "emptyHeadingSearch": "No New Requests Found for {{searchQuery}}",
+      "emptyDescription": "New booking inquiries will appear here.",
+      "emptyDescriptionSearch": "New booking inquiries will appear here. Or you can browse using other keywords or filters.",
+      "card": {
+        "service": "Service",
+        "paymentStatus": "Payment Status",
+        "date": "Date",
+        "time": "Time",
+        "duration": "Duration",
+        "amount": "Amount",
+        "vendorName": "Vendor Name",
+        "vendorEmail": "Vendor Email",
+        "customerName": "Customer Name",
+        "customerPhone": "Customer Phone No",
+        "progress": "Progress"
+      }
+    },
+    "bookingsSection": {
+      "specialRequests": "Special Requests",
+      "emptyHeading": "You currently have no bookings.",
+      "emptyHeadingSearch": "No Bookings Found for {{searchQuery}}",
+      "emptyEventsHeading": "You currently have no events.",
+      "emptyEventsHeadingSearch": "No Events Found for {{searchQuery}}",
+      "emptyEventsDescription": "Your events will be listed here after application process.",
+      "emptyEventsDescriptionSearch": "Your events will be listed here after application process. Or you can browse using other keywords or filters.",
+      "emptyDescription": "Your confirmed and past bookings will be listed here once you start receiving requests.",
+      "emptyDescriptionSearch": "Your confirmed and past bookings will be listed here once you start receiving requests. Or you can browse using other keywords or filters.",
+      "checkout": "Checkout"
+    }
+  },
+  "availability": {
+    "statusTitle": "Availability Status",
+    "statusSubtitle": "Customers can book available time slots",
+    "hint": "Add time windows when new bookings can start (e.g., 9:00–17:00).",
+    "saveChanges": "Save changes",
+    "notAvailable": "Not available",
+    "addHours": "Add Hours",
+    "add": "Add",
+    "startLabel": "Start time",
+    "endLabel": "End time",
+    "missingTimeError": "*Please select both start and end times.",
+    "invalidRangeError": "*End time must be after start time.",
+    "overlapError": "*This time range overlaps with an existing slot."
+  },
+  "validation": {
+    "auth": {
+      "allFieldsRequired": "*All fields are required",
+      "passwordRequired": "*Password is required",
+      "otpRequired": "*OTP is required",
+      "otpMustBe4Digits": "*OTP must be 6 digits",
+      "imageRequired": "*Image is required",
+      "emailRequired": "*Email is required",
+      "emailInvalid": "*Please enter a valid email address",
+      "nameMinLength": "*Name must be at least 2 characters",
+      "nameRequired": "*Name is required",
+      "passwordMinLength": "*Password must be at least 8 characters",
+      "passwordLowercase": "*Password must contain at least one lowercase letter",
+      "passwordUppercase": "*Password must contain at least one uppercase letter",
+      "passwordNumber": "*Password must contain at least one number",
+      "passwordSpecialChar": "*Password must contain at least one special character",
+      "passwordsMustMatch": "*Passwords must match",
+      "confirmPasswordRequired": "*Please confirm your password",
+      "newPasswordMustBeDifferent": "*New password must be different from current password",
+      "currentPasswordRequired": "*Current password is required",
+      "otpLength": "*OTP must be exactly 6 digits",
+      "otpNumbersOnly": "*OTP must contain only numbers",
+      "phoneRequired": "*Phone is required",
+      "phoneInvalid": "*Please enter a valid phone number",
+      "addressRequired": "*Address is required",
+      "nameNoSpaces": "*Name cannot contain spaces"
+    },
+    "listing": {
+      "titleRequired": "*Title is required",
+      "categoryRequired": "*Category is required",
+      "descriptionRequired": "*Description is required",
+      "minHoursRequired": "*Minimum hours are required",
+      "maxHoursRequired": "*Maximum hours are required",
+      "hourlyRateRequired": "*Hourly rate is required",
+      "dailyRateRequired": "*Daily rate is required",
+      "initialQuantityRequired": "*Initial quantity is required",
+      "packagePriceRequired": "*Package price is required",
+      "deliveryRequired": "*Delivery option is required",
+      "locationRequired": "*Location is required",
+      "minHoursGreaterThanMax": "*Maximum hours cannot be less than or equal to minimum hours.",
+      "imagesRequired": "*At least one image is required.",
+      "imagesMaxLimit": "*You can upload up to 6 images.",
+      "imageSizeLimit": "*Each image must be 5MB or smaller. Please choose smaller files.",
+      "pricePerTableRequired": "*Price per table is required",
+      "pricePerSeatingRequired": "*Price per seating is required",
+      "pricePerLinensRequired": "*Price per linens is required",
+      "pricePerTentRequired": "*Price per tent is required",
+      "pricePerCanopyRequired": "*Price per canopy is required",
+      "pricePerSpeakerRequired": "*Price per speaker is required",
+      "pricePerMicrophoneRequired": "*Price per microphone is required",
+      "pricePerStageRequired": "*Price per stage is required",
+      "pricePerFlooringRequired": "*Price per flooring is required",
+      "pricePerHeadRequired": "*Price per head is required",
+      "fixedPriceRequired": "*Fixed price is required",
+      "rateTypeRequired": "*Rate type selection is required"
+    },
+    "booking": {
+      "valueRequired": "*Value is required",
+      "atLeastOneQuantityRequired": "*At least one category quantity must be greater than 0",
+      "valueMustBeNumber": "*Value must be a number",
+      "valueMustBeWholeNumber": "*Value must be a whole number",
+      "valueMustBeGreaterThanZero": "*Value must be greater than 0",
+      "valueMustBeZeroOrGreater": "*Value must be 0 or greater",
+      "addressRequired": "*Address is required",
+      "dateRequired": "*Date is required",
+      "startTimeRequired": "*Start time is required",
+      "durationRequired": "*Duration is required"
+    },
+    "disputes": {
+      "bookingIdRequired": "*Booking ID is required",
+      "commentsMinLength": "*Comments must be at least 10 characters long",
+      "commentsMaxLength": "*Comments must not exceed 1000 characters",
+      "resolutionRequired": "*Resolution message is required"
+    }
+  },
+  "messages": {
+    "threadType": {
+      "booking": "Booking",
+      "inquiry": "Inquiry"
+    },
+    "status": {
+      "active": "Active",
+      "archived": "Archived"
+    },
+    "input": {
+      "placeholder": "Type your message, then press Send",
+      "hint": "Be clear and include dates or details. Vendors usually reply within a day.",
+      "gotIt": "Got it"
+    }
+  },
+  "messagesPage": {
+    "title": "Messages",
+    "searchPlaceholder": "Search conversations...",
+    "subtitle": "Start a conversation by messaging a vendor or customer",
+    "emptyHeading": "No messages yet",
+    "emptyDescription": "Start a conversation by messaging a vendor or customer",
+    "noMoreMessages": "No more messages",
+    "loadingMore": "Loading more...",
+    "selectConversation": "Select a conversation",
+    "chooseMessageThread": "Choose a message thread from the list to start chatting",
+    "noMessagesYet": "No messages yet. Start the conversation!"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "emptyMessage": "No notifications found",
+    "checkout": "Checkout",
+    "markAllAsRead": "Mark All as Read",
+    "viewDisputes": "View Disputes",
+    "viewBookings": "View Bookings",
+    "viewEvents": "View Events",
+    "viewUsers": "View Users",
+    "viewListings": "View Listings",
+    "viewRequests": "View Requests"
+  },
+  "browsePage": {
+    "title": "Browse Party Supplies & Services",
+    "description": "Find everything you need for your perfect party.",
+    "searchPlaceholder": "Search for party supplies, services, or vendors...",
+    "filters": "Filters",
+    "sort": "Sort",
+    "resultsCount": {
+      "showing": "Showing",
+      "result": "result",
+      "results": "results",
+      "of": "of"
+    },
+    "empty": {
+      "heading": "No listings found",
+      "description": "Try adjusting your filters or search query."
+    },
+    "filtersPanel": {
+      "applyFilters": "Apply Filters",
+      "clearAll": "Clear all",
+      "location": {
+        "label": "Location and distance",
+        "placeholder": "Enter location...",
+        "radiusPlaceholder": "Select radius",
+        "getMyLocation": "Get My Location",
+        "gettingLocation": "Getting location...",
+        "getMyLocationTooltip": "Click to use your current location. This will enable the radius dropdown to filter listings by distance."
+      },
+      "priceRange": {
+        "label": "Price Range",
+        "minPlaceholder": "Min",
+        "maxPlaceholder": "Max",
+        "maxPriceError": "Maximum price must be greater than minimum price"
+      },
+      "rating": {
+        "title": "Delivery",
+        "minRatingPlaceholder": "Minimum rating",
+        "deliveryPlaceholder": "Delivery options"
+      },
+      "vendorOptions": {
+        "label": "Vendor Options",
+        "verifiedOnly": "Verified vendors only"
+      },
+      "activeFilters": {
+        "label": "Active Filters"
+      }
+    }
+  },
+  "status": {
+    "new_requests": "New Requests",
+    "in_dispute": "In Dispute",
+    "resolved": "Resolved",
+    "refunded": "Refunded",
+    "dispute_resolved": "Resolved",
+    "confirmed": "Confirmed",
+    "in_progress": "In Progress",
+    "ready_for_pickup": "Ready for Pickup",
+    "out_for_delivery": "Out for Delivery",
+    "delivered": "Completed",
+    "in_use": "In Use",
+    "awaiting_return": "Awaiting Return",
+    "returned": "Returned",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "pending": "Pending",
+    "paid": "Paid",
+    "failed": "Failed",
+    "booking": "Booking",
+    "inquiry": "Inquiry"
+  },
+  "disputes": {
+    "title": "Dispute Management",
+    "subtitle": "Handle customer disputes, process refunds, and manage resolution chats",
+    "status": {
+      "open": "Open",
+      "underReview": "Under Review",
+      "resolved": "Resolved",
+      "refunded": "Refunded",
+      "closed": "Closed"
+    },
+    "sort": {
+      "newest": "Newest",
+      "oldest": "Oldest",
+      "statusPriority": "Status Priority"
+    },
+    "filters": {
+      "allStatus": "All Status"
+    },
+    "actions": {
+      "openDispute": "Open Dispute",
+      "viewDispute": "View Dispute Details",
+      "hideDispute": "Hide Dispute Details",
+      "cancelBooking": "Cancel Booking",
+      "processRefund": "Process Refund",
+      "resolveDispute": "Resolve Dispute",
+      "viewDetails": "View Details",
+      "sendEmail": "Send Email",
+      "emailSubject": "Dispute follow-up",
+      "emailBody": "Hello,\n\nPlease see details regarding this dispute.\n\nThank you."
+    },
+    "messages": {
+      "windowExpired": "The dispute window has expired. Disputes must be opened within 2 days of booking completion.",
+      "eligible": "You can open a dispute for this booking",
+      "notEligible": "You cannot open a dispute for this booking",
+      "disputeCreated": "Dispute created successfully",
+      "disputeUpdated": "Dispute updated successfully",
+      "disputeResolved": "Dispute resolved successfully",
+      "refundProcessed": "Refund processed successfully"
+    },
+    "tooltip": {
+      "timeRemaining": "Time remaining to open dispute",
+      "windowExpired": "Dispute window has expired"
+    },
+    "modal": {
+      "commentsLabel": "Reason for Dispute",
+      "commentsPlaceholder": "Please describe the issue in detail (minimum 10 characters)...",
+      "adminNotesLabel": "Admin Notes",
+      "adminNotesPlaceholder": "Enter the admin notes for this action...",
+      "confirmResolveDescription": "Are you sure you want to mark this dispute as resolved?",
+      "confirmRefundDescription": "Are you sure you want to process a refund for this dispute?"
+    },
+    "refundModal": {
+      "title": "Process refund",
+      "description": "Select the refund type. The refundable amount excludes platform and Stripe processing fees.",
+      "refundTypeLabel": "Refund type",
+      "fullRefundLabel": "Full refund",
+      "partialRefundLabel": "Partial refund",
+      "partialAmountLabel": "Refund amount (USD)",
+      "partialAmountPlaceholder": "Enter the amount to refund",
+      "partialAmountMaxError": "Amount cannot exceed {{max}} (booking total minus platform and Stripe fees)",
+      "amountBreakdownTitle": "Amount breakdown",
+      "bookingTotalLabel": "Booking total",
+      "estimatedFeesLabel": "Estimated fees (platform + Stripe)",
+      "maxRefundLabel": "Refundable amount",
+      "adminNotesLabel": "Admin notes (optional)",
+      "adminNotesPlaceholder": "Add internal notes for this refund...",
+      "confirmButton": "Process refund",
+      "cancelButton": "Cancel",
+      "resolutionFull": "Refund processed by admin",
+      "resolutionPartial": "Partial refund processed by admin"
+    },
+    "labels": {
+      "booking": "Booking",
+      "customer": "Customer",
+      "vendor": "Vendor",
+      "locationRequests": "Location & Requests",
+      "dispute": "Dispute",
+      "title": "Title",
+      "categories": "Categories",
+      "type": "Type",
+      "price": "Price",
+      "date": "Date",
+      "time": "Time",
+      "duration": "Duration",
+      "delivery": "Delivery",
+      "paymentStatus": "Payment Status",
+      "disputeDeadline": "Dispute Deadline",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "business": "Business",
+      "businessName": "Business Name",
+      "listingAddress": "Listing Address",
+      "customerAddress": "Customer Address",
+      "specialRequests": "Special Requests",
+      "comments": "Comments",
+      "adminNotes": "Admin Notes",
+      "created": "Created",
+      "updated": "Updated",
+      "noCategory": "No category",
+      "status": "Status"
+    }
+  },
+  "hero": {
+    "makeEvery": "Make Every",
+    "celebration": "Celebration",
+    "unforgettable": "Unforgettable",
+    "heroDescription": "Connect with verified vendors for tables, DJ services, photo booths, catering, and everything you need for the perfect party.",
+    "imageAlt": "Friends celebrating at a colorful outdoor party with balloons",
+    "searchPlaceholder": "Tables, DJ, Photo Booth...",
+    "locationPlaceholder": "Enter location",
+    "type": "date",
+    "browseInventory": "Browse Inventory",
+    "trustedVendors": "Trusted Vendors",
+    "trustedVendorsDescription": "Only verified professionals — curated for your peace of mind.",
+    "curatedForCelebrations": "Curated for Celebrations",
+    "curatedForCelebrationsDescription": "Designed for birthdays, baby showers, backyard bashes & beyond.",
+    "bookInMinutes": "Book in Minutes",
+    "bookInMinutesDescription": "Fast, flexible booking — no phone tag or back-and-forth.",
+    "startPlanning": "Start Planning"
+  },
+  "featuredListings": {
+    "title": "Featured Listings",
+    "description": "Discover top-rated listings in your area",
+    "errorTitle": "Unable to load featured listings",
+    "emptyTitle": "No featured listings",
+    "emptyDescription": "Check back soon or browse all listings."
+  },
+  "howItWorks": {
+    "title": "How PartyGo",
+    "titleHighlight": "Works for You",
+    "description": "Planning your perfect party is just four simple steps away. Our streamlined process makes it easy and stress-free.",
+    "steps": {
+      "discover": {
+        "title": "Discover & Browse",
+        "description": "Search through our curated selection of verified vendors. Filter by category, location, price, and ratings to find exactly what you need."
+      },
+      "connect": {
+        "title": "Connect & Quote",
+        "description": "Message vendors directly through our platform. Get personalized quotes, ask questions, and discuss your specific party requirements."
+      },
+      "book": {
+        "title": "Book & Secure",
+        "description": "Once you've found the perfect vendor, book their services securely. Schedule delivery, setup times, and manage all details in one place."
+      },
+      "celebrate": {
+        "title": "Celebrate",
+        "description": "Enjoy your amazing party!"
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Planning?",
+      "description": "Join thousands of happy customers who've created unforgettable celebrations with PartyGo",
+      "findVendors": "Find Listings Now"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Customers",
+    "titleHighlight": "Are Saying",
+    "description": "Real stories from real customers who created unforgettable celebrations with PartyGo",
+    "stats": {
+      "averageRating": "Average Rating",
+      "happyReviews": "Happy Reviews",
+      "wouldRecommend": "Would Recommend"
+    },
+    "cta": {
+      "title": "Join Our Happy Customers",
+      "button": "Start Planning Today"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "description": "Get answers to common questions about using PartyGo for your next celebration",
+    "questions": {
+      "howItWorks": {
+        "question": "How does PartyGo work?",
+        "answer": "PartyGo is a marketplace that connects party hosts with verified vendors. Simply search for what you need, browse vendor profiles, read reviews, and book directly through our platform. We handle the communication and booking process to make party planning stress-free."
+      },
+      "vendorVerification": {
+        "question": "Are all vendors verified?",
+        "answer": "Yes! Every vendor on PartyGo goes through our rigorous verification process. We check their business licenses, insurance, references, and past customer reviews. Our verified badge ensures you're working with legitimate, professional vendors."
+      },
+      "eventTypes": {
+        "question": "What types of events do you support?",
+        "answer": "PartyGo supports all types of celebrations - birthday parties, weddings, corporate events, baby showers, anniversaries, graduations, holiday parties, and more. Our vendors cater to events of all sizes, from intimate gatherings to large celebrations."
+      },
+      "payments": {
+        "question": "How do payments work?",
+        "answer": "Payments are processed securely through our platform. You can pay with credit cards, debit cards, or other accepted payment methods. Many vendors require a deposit to secure your booking, with the remaining balance due closer to your event date."
+      },
+      "cancellation": {
+        "question": "What if I need to cancel or reschedule?",
+        "answer": "Cancellation and rescheduling policies vary by vendor. Each vendor's specific policy is clearly stated on their profile. We recommend reviewing these policies before booking. Our customer support team is always available to help facilitate any necessary changes."
+      },
+      "customerSupport": {
+        "question": "Do you offer customer support?",
+        "answer": "Absolutely! Our customer support team is available to help with any questions or issues. You can reach us through our platform messaging, email, or phone. We're here to ensure your party planning experience is smooth and successful."
+      },
+      "multipleVendors": {
+        "question": "Can I book multiple vendors for one event?",
+        "answer": "Yes! Many customers book multiple vendors for their events - for example, tables and chairs from one vendor, a DJ from another, and catering from a third. Our platform makes it easy to coordinate multiple bookings for your event."
+      },
+      "bookingAdvance": {
+        "question": "How far in advance should I book?",
+        "answer": "We recommend booking as early as possible, especially for popular dates like weekends and holidays. Many vendors book up 2-6 months in advance for peak seasons. However, you can often find great options even with shorter notice, depending on your location and requirements."
+      }
+    },
+    "cta": {
+      "title": "Still Have Questions?",
+      "description": "Our friendly customer support team is here to help you every step of the way",
+      "contactSupport": "Contact Support",
+      "browseHelpCenter": "Browse Help Center"
+    }
+  },
+  "becomeAVendor": {
+    "header": {
+      "title": "Become a Vendor",
+      "description": "Showcase your services, talk to customers, and manage bookings in one place."
+    },
+    "featureCards": {
+      "whyJoin": {
+        "title": "Why join PartyGo?",
+        "items": [
+          "Get discovered by ready-to-book customers",
+          "In-platform messaging to keep details organized",
+          "Simple booking workflow with clear timelines"
+        ],
+        "listType": "disc"
+      },
+      "gettingStarted": {
+        "title": "Getting started is easy",
+        "items": [
+          "Create your listing with photos and pricing",
+          "Set your availability and response time",
+          "Respond to requests and confirm bookings"
+        ],
+        "listType": "decimal"
+      }
+    },
+    "actionCard": {
+      "title": "Ready to go"
+    },
+    "customerLogoutToast": "Please log out of your customer account and sign up as a vendor.",
+    "actionButtons": {
+      "createListing": "Create your first listing",
+      "signUp": "Sign up as Vendor",
+      "talkToCustomers": "Talk to customers"
+    },
+    "testimonial": {
+      "title": "What vendors say",
+      "quote": "PartyGo makes it simple to communicate and book – I spend more time serving clients and less time juggling apps."
+    }
+  },
+  "contact": {
+    "header": {
+      "title": "Contact & Feedback",
+      "description": "We read every message and typically respond within 1–2 business days."
+    },
+    "feedback": {
+      "title": "Send Feedback",
+      "description": "Tell us what's working, what's confusing, or report a bug. Your current page and email will be included automatically.",
+      "button": "Email support@partygo.app",
+      "mailtoSubject": "Feedback – PartyGo"
+    },
+    "otherWays": {
+      "title": "Other ways to reach us",
+      "emailLabel": "Email:",
+      "availability": "Availability: Mon–Fri, 9am–6pm PT",
+      "delayNote": "Responses may be delayed on holidays/weekends"
+    }
+  },
+  "safetyGuidelinesPage": {
+    "header": {
+      "title": "Safety Guidelines",
+      "description": "Best practices for a smooth booking experience"
+    },
+    "intro": {
+      "title": "Quick reminders",
+      "items": [
+        "Keep communication in PartyGo Messages so details stay in one place.",
+        "Book through PartyGo to keep a clear record of your order and updates.",
+        "If something goes wrong, contact support as soon as possible."
+      ]
+    },
+    "sections": {
+      "beforeBooking": {
+        "title": "Before you book",
+        "items": [
+          "Confirm event details in Messages (date, time, address, setup/delivery).",
+          "Review what's included (quantity, duration, add-ons) and any policies.",
+          "For equipment rentals, ask about pickup/return windows and requirements."
+        ]
+      },
+      "duringBooking": {
+        "title": "During booking",
+        "items": [
+          "Double-check your selections (date, duration/quantity) before confirming.",
+          "Use PartyGo messaging for last‑minute changes so there’s a shared record.",
+          "Avoid sharing sensitive information (passwords, OTPs, bank details)."
+        ]
+      },
+      "dayOfEvent": {
+        "title": "Day of event",
+        "items": [
+          "Share access instructions and a point of contact ahead of time.",
+          "For rentals, take photos at delivery/pickup and at return (condition + count).",
+          "Keep any receipts/invoices for your records."
+        ]
+      },
+      "issues": {
+        "title": "If you need help",
+        "items": [
+          "Reach out in Messages first for quick coordination.",
+          "If an issue isn’t resolved, contact PartyGo support with your booking reference.",
+          "Include screenshots/photos when relevant (damage, missing items, delays)."
+        ]
+      }
+    },
+    "helpCta": {
+      "title": "Need help right now?",
+      "description": "Email support and include your booking reference for faster assistance.",
+      "button": "Email support",
+      "mailtoSubject": "Safety help – PartyGo"
+    }
+  }
+}
