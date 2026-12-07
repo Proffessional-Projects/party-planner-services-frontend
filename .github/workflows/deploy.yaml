@@ -1,30 +1,30 @@
-name: Deploy to EC2
+# name: Deploy to EC2
 
-on:
-  push:
-    branches:
-      - dev
+# on:
+#   push:
+#     branches:
+#       - dev
 
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
+# jobs:
+#   deploy:
+#     runs-on: ubuntu-latest
 
-    steps:
-      - name: Checkout Code
-        uses: actions/checkout@v3
+#     steps:
+#       - name: Checkout Code
+#         uses: actions/checkout@v3
 
-      - name: Deploy to EC2 and Restart PM2
-        uses: appleboy/ssh-action@v0.1.8
-        with:
-          host: ${{ secrets.HOST }}
-          username: ${{ secrets.USER }}
-          key: ${{ secrets.SSH_KEY }}
-          script: |
-            set -e
-            cd /home/ubuntu/frontend
-            git pull origin dev
-            yarn
-            yarn run build
-            # Restart or start the app using PM2
-            pm2 restart Frontend || pm2 start "serve -s dist -l 3000" --name Frontend
-            pm2 save
+#       - name: Deploy to EC2 and Restart PM2
+#         uses: appleboy/ssh-action@v0.1.8
+#         with:
+#           host: ${{ secrets.HOST }}
+#           username: ${{ secrets.USER }}
+#           key: ${{ secrets.SSH_KEY }}
+#           script: |
+#             set -e
+#             cd /home/ubuntu/frontend
+#             git pull origin dev
+#             yarn
+#             yarn run build
+#             # Restart or start the app using PM2
+#             pm2 restart Frontend || pm2 start "serve -s dist -l 3000" --name Frontend
+#             pm2 save
